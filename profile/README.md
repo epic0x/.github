@@ -1,15 +1,18 @@
-## @epic0x
+## epic0x
 
-> epic AIxWeb3 projects
+A sandbox for open-source AI infrastructure and cybersecurity on distributed systems.
 
-Submit new repos by opening an issue [here](https://github.com/epic-archives/.github/issues)
-<!--
+### Incubator
 
-**Here are some ideas to get you started:**
+We incubate startups on epic0x. Teams build in the open here, ship early and grow into their own companies.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+### Featured: aiteam.space
+
+Your own AI team. Each teammate runs in a private container and works with you from chat, calls, Claude and ChatGPT.
+
+- Site: [aiteam.space](https://aiteam.space)
+- Plugin: [aiteam-mcp-plugin](https://github.com/epic0x/aiteam-mcp-plugin)
+
+### Contribute
+
+Issues and pull requests are welcome on every public repo.
