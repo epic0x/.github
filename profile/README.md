@@ -2,6 +2,8 @@
 
 A sandbox for open-source AI infrastructure and cybersecurity on distributed systems.
 
+Website: [epic0x.com](https://epic0x.com)
+
 ### Incubator
 
 We incubate startups on epic0x. Teams build in the open here, ship early and grow into their own companies.
